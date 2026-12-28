@@ -10,7 +10,7 @@ Stuck on a crease? Here's how to get help.
 On the payment screen, tap Restore purchase. Make sure you're signed in to the App Store with the same Apple Account you bought it with.
 
 **What does the one payment unlock?**
-Chapters two to four, both endings and the endless mode. Chapter one is free. There is nothing else to buy.
+Chapters two to four, both endings, the ten burned drafts and the endless mode. Chapter one is free. There is nothing else to buy.
 
 **The screen flashes too much.**
 Open the pause menu and turn on Less flashing. It turns on by itself if your device is set to reduce motion.
